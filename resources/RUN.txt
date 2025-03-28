@@ -1,3 +1,320 @@
-# TODO: For every project run your program.
-#       Then copy and paste the output in a file titled RUN under resources folder. 
+NORMAL OPERATION SAMPLE OUTPUT
+--------------------------------------
 
+sensors by room number [('4201', 'Foundations Lab', 1), ('4204', 'CS Lab', 2), ('4205', 'Tiled Room', 4), ('4213', 'STEM Center', 0), ('4218', 'Workshop Room', 3), ('Out', 'Outside', 10)]
+active_list is [0, 1, 2, 3, 4, 10]
+
+STEM Center Temperature Project
+Haadi Khan
+
+Main Menu
+---------
+1 - Process a new data file
+2 - Choose units
+3 - Edit room filter
+4 - Show summary statistics
+5 - Show temperature by date and time
+6 - Show histogram of temperatures
+7 - Quit
+the current temperature is None
+Enter [1-7] for the menu option you would like to select: 1
+Please enter the path and file name of the new dataset: resources/Temperatures_0806.csv
+Loaded 11724 samples.
+Enter a name for this file. Name must be between 3 and 20 letters: Test Week
+
+Main Menu
+---------
+1 - Process a new data file
+2 - Choose units
+3 - Edit room filter
+4 - Show summary statistics
+5 - Show temperature by date and time
+6 - Show histogram of temperatures
+7 - Quit
+the current temperature is 20.45544117647059
+Enter [1-7] for the menu option you would like to select: 3
+sensors = {'4201': 1, '4204': 2, '4205': 4, '4213': 0, '4218': 3, 'Out': 10}
+Printing filtered sensor list.
+4201: Foundations Lab [ACTIVE]
+4204: CS Lab [ACTIVE]
+4205: Tiled Room [ACTIVE]
+4213: STEM Center [ACTIVE]
+4218: Workshop Room [ACTIVE]
+Out: Outside [ACTIVE]
+
+Type the sensor number to toggle (e.g.4201) or x to end: 4201
+Room 4201 found 1 in list.
+Printing filtered sensor list.
+4201: Foundations Lab
+4204: CS Lab [ACTIVE]
+4205: Tiled Room [ACTIVE]
+4213: STEM Center [ACTIVE]
+4218: Workshop Room [ACTIVE]
+Out: Outside [ACTIVE]
+
+Type the sensor number to toggle (e.g.4201) or x to end: 4204
+Room 4204 found 2 in list.
+Printing filtered sensor list.
+4201: Foundations Lab
+4204: CS Lab
+4205: Tiled Room [ACTIVE]
+4213: STEM Center [ACTIVE]
+4218: Workshop Room [ACTIVE]
+Out: Outside [ACTIVE]
+
+Type the sensor number to toggle (e.g.4201) or x to end: 4205
+Room 4205 found 4 in list.
+Printing filtered sensor list.
+4201: Foundations Lab
+4204: CS Lab
+4205: Tiled Room
+4213: STEM Center [ACTIVE]
+4218: Workshop Room [ACTIVE]
+Out: Outside [ACTIVE]
+
+Type the sensor number to toggle (e.g.4201) or x to end: Out
+Room Out found 10 in list.
+Printing filtered sensor list.
+4201: Foundations Lab
+4204: CS Lab
+4205: Tiled Room
+4213: STEM Center [ACTIVE]
+4218: Workshop Room [ACTIVE]
+Out: Outside
+
+Type the sensor number to toggle (e.g.4201) or x to end: x
+
+Main Menu
+---------
+1 - Process a new data file
+2 - Choose units
+3 - Edit room filter
+4 - Show summary statistics
+5 - Show temperature by date and time
+6 - Show histogram of temperatures
+7 - Quit
+the current temperature is 20.64869565217391
+Enter [1-7] for the menu option you would like to select: 5
+Average Temperatures for Test Week
+Units are in Celsius
+             SUN   MON   TUE   WED   THU   FRI   SAT
+Mid-1AM     20.4  20.2  22.6  21.8  21.4  21.5  19.3
+1AM-2AM     20.5  20.2  22.5  21.7  21.3  21.4  19.4
+2AM-3AM     20.6  20.1  22.4  21.6  21.1  21.3  19.4
+3AM-4AM     20.7  20.0  22.3  21.5  21.0  21.3  19.5
+4AM-5AM     20.7  20.0  22.3  21.4  20.9  21.2  19.5
+5AM-6AM     20.7  20.0  22.3  21.4  20.9  21.1  19.5
+6AM-7AM     20.4  20.0  22.3  21.2  20.8  20.9  19.5
+7AM-8AM     20.1  20.1  22.1  21.1  20.9  20.6  19.5
+8AM-9AM     19.7  20.1  21.7  20.9  20.9  20.2  19.5
+9AM-10AM    19.6  20.6  22.0  20.8  21.5  19.5  19.6
+10AM-11AM   19.5  21.3  22.4  21.0  22.0  19.2  19.5
+11AM-NOON   19.4  21.6  22.9  21.3  22.3  19.2  19.2
+NOON-1PM    19.3  21.8  22.8  21.8  22.3  19.1  18.8
+1PM-2PM     19.3  22.2  23.1  22.4  22.2  18.9  18.6
+2PM-3PM     19.4  22.7  23.5  22.8  22.4  18.9  18.5
+3PM-4PM     19.3  22.9  23.7  23.3  22.6  18.9  18.4
+4PM-5PM     19.3  23.2  24.0  23.6  23.0  18.9  18.3
+5PM-6PM     19.3  23.4  24.3  23.8  23.4  18.9  18.3
+6PM-7PM     19.3  23.0  24.0  23.7  23.0  18.8  18.2
+7PM-8PM     19.6  23.0  23.4  23.0  22.5  18.7  18.2
+8PM-9PM     19.9  23.0  22.8  22.5  22.0  18.5  18.2
+9PM-10PM    20.1  23.0  22.3  22.0  21.7  18.6  18.3
+10PM-11PM   20.2  22.9  22.1  21.8  21.6  19.0  18.6
+11PM-MID    20.3  22.8  22.0  21.6  21.5  19.2  18.7
+
+Main Menu
+---------
+1 - Process a new data file
+2 - Choose units
+3 - Edit room filter
+4 - Show summary statistics
+5 - Show temperature by date and time
+6 - Show histogram of temperatures
+7 - Quit
+the current temperature is 20.64869565217391
+Enter [1-7] for the menu option you would like to select: 2
+Current units in Celsius.
+Choose new units:
+0 - Celsius
+1 - Fahrenheit
+2 - Kelvin
+Which unit? [Enter 0, 1, or 2]
+1
+
+Main Menu
+---------
+1 - Process a new data file
+2 - Choose units
+3 - Edit room filter
+4 - Show summary statistics
+5 - Show temperature by date and time
+6 - Show histogram of temperatures
+7 - Quit
+the current temperature is 20.64869565217391
+Enter [1-7] for the menu option you would like to select: 5
+Average Temperatures for Test Week
+Units are in Fahrenheit
+             SUN   MON   TUE   WED   THU   FRI   SAT
+Mid-1AM     68.8  68.4  72.7  71.3  70.6  70.7  66.8
+1AM-2AM     69.0  68.3  72.5  71.1  70.3  70.5  66.9
+2AM-3AM     69.1  68.3  72.3  70.9  70.0  70.4  67.0
+3AM-4AM     69.2  68.1  72.2  70.8  69.8  70.3  67.0
+4AM-5AM     69.2  68.1  72.1  70.6  69.7  70.1  67.1
+5AM-6AM     69.2  68.0  72.1  70.5  69.6  70.0  67.1
+6AM-7AM     68.8  67.9  72.1  70.1  69.4  69.6  67.1
+7AM-8AM     68.1  68.1  71.8  70.0  69.5  69.2  67.1
+8AM-9AM     67.4  68.1  71.1  69.5  69.7  68.3  67.1
+9AM-10AM    67.3  69.1  71.5  69.4  70.6  67.1  67.2
+10AM-11AM   67.1  70.4  72.3  69.9  71.5  66.6  67.2
+11AM-NOON   66.9  70.9  73.2  70.4  72.2  66.6  66.6
+NOON-1PM    66.8  71.2  73.1  71.3  72.1  66.3  65.9
+1PM-2PM     66.7  71.9  73.6  72.3  71.9  66.1  65.5
+2PM-3PM     66.9  72.8  74.3  73.1  72.3  66.1  65.2
+3PM-4PM     66.7  73.3  74.7  74.0  72.7  66.1  65.0
+4PM-5PM     66.7  73.8  75.1  74.4  73.4  66.0  64.9
+5PM-6PM     66.7  74.2  75.7  74.9  74.0  66.0  64.9
+6PM-7PM     66.7  73.5  75.1  74.6  73.5  65.8  64.8
+7PM-8PM     67.2  73.4  74.0  73.4  72.5  65.7  64.8
+8PM-9PM     67.8  73.4  73.0  72.6  71.7  65.4  64.7
+9PM-10PM    68.1  73.3  72.2  71.7  71.1  65.5  64.9
+10PM-11PM   68.3  73.2  71.8  71.3  70.9  66.3  65.5
+11PM-MID    68.6  73.0  71.5  70.9  70.8  66.6  65.7
+
+Main Menu
+---------
+1 - Process a new data file
+2 - Choose units
+3 - Edit room filter
+4 - Show summary statistics
+5 - Show temperature by date and time
+6 - Show histogram of temperatures
+7 - Quit
+the current temperature is 20.64869565217391
+Enter [1-7] for the menu option you would like to select: 3
+sensors = {'4201': 1, '4204': 2, '4205': 4, '4213': 0, '4218': 3, 'Out': 10}
+Printing filtered sensor list.
+4201: Foundations Lab
+4204: CS Lab
+4205: Tiled Room
+4213: STEM Center [ACTIVE]
+4218: Workshop Room [ACTIVE]
+Out: Outside
+
+Type the sensor number to toggle (e.g.4201) or x to end: 4213
+Room 4213 found 0 in list.
+Printing filtered sensor list.
+4201: Foundations Lab
+4204: CS Lab
+4205: Tiled Room
+4213: STEM Center
+4218: Workshop Room [ACTIVE]
+Out: Outside
+
+Type the sensor number to toggle (e.g.4201) or x to end: 4218
+Room 4218 found 3 in list.
+Printing filtered sensor list.
+4201: Foundations Lab
+4204: CS Lab
+4205: Tiled Room
+4213: STEM Center
+4218: Workshop Room
+Out: Outside
+
+Type the sensor number to toggle (e.g.4201) or x to end: x
+
+Main Menu
+---------
+1 - Process a new data file
+2 - Choose units
+3 - Edit room filter
+4 - Show summary statistics
+5 - Show temperature by date and time
+6 - Show histogram of temperatures
+7 - Quit
+the current temperature is None
+Enter [1-7] for the menu option you would like to select: 5
+Average Temperatures for Test Week
+Units are in Fahrenheit
+             SUN   MON   TUE   WED   THU   FRI   SAT
+Mid-1AM      ---   ---   ---   ---   ---   ---   ---
+1AM-2AM      ---   ---   ---   ---   ---   ---   ---
+2AM-3AM      ---   ---   ---   ---   ---   ---   ---
+3AM-4AM      ---   ---   ---   ---   ---   ---   ---
+4AM-5AM      ---   ---   ---   ---   ---   ---   ---
+5AM-6AM      ---   ---   ---   ---   ---   ---   ---
+6AM-7AM      ---   ---   ---   ---   ---   ---   ---
+7AM-8AM      ---   ---   ---   ---   ---   ---   ---
+8AM-9AM      ---   ---   ---   ---   ---   ---   ---
+9AM-10AM     ---   ---   ---   ---   ---   ---   ---
+10AM-11AM    ---   ---   ---   ---   ---   ---   ---
+11AM-NOON    ---   ---   ---   ---   ---   ---   ---
+NOON-1PM     ---   ---   ---   ---   ---   ---   ---
+1PM-2PM      ---   ---   ---   ---   ---   ---   ---
+2PM-3PM      ---   ---   ---   ---   ---   ---   ---
+3PM-4PM      ---   ---   ---   ---   ---   ---   ---
+4PM-5PM      ---   ---   ---   ---   ---   ---   ---
+5PM-6PM      ---   ---   ---   ---   ---   ---   ---
+6PM-7PM      ---   ---   ---   ---   ---   ---   ---
+7PM-8PM      ---   ---   ---   ---   ---   ---   ---
+8PM-9PM      ---   ---   ---   ---   ---   ---   ---
+9PM-10PM     ---   ---   ---   ---   ---   ---   ---
+10PM-11PM    ---   ---   ---   ---   ---   ---   ---
+11PM-MID     ---   ---   ---   ---   ---   ---   ---
+
+Main Menu
+---------
+1 - Process a new data file
+2 - Choose units
+3 - Edit room filter
+4 - Show summary statistics
+5 - Show temperature by date and time
+6 - Show histogram of temperatures
+7 - Quit
+the current temperature is None
+Enter [1-7] for the menu option you would like to select: 7
+Thank you for using the STEM Center Temperature Project
+
+Process finished with exit code 0
+-----------------------------------------------------------
+
+
+
+
+
+MISSING DATASET
+-----------------------------------------------------------
+sensors by room number [('4201', 'Foundations Lab', 1), ('4204', 'CS Lab', 2), ('4205', 'Tiled Room', 4), ('4213', 'STEM Center', 0), ('4218', 'Workshop Room', 3), ('Out', 'Outside', 10)]
+active_list is [0, 1, 2, 3, 4, 10]
+
+STEM Center Temperature Project
+Haadi Khan
+
+Main Menu
+---------
+1 - Process a new data file
+2 - Choose units
+3 - Edit room filter
+4 - Show summary statistics
+5 - Show temperature by date and time
+6 - Show histogram of temperatures
+7 - Quit
+the current temperature is None
+Enter [1-7] for the menu option you would like to select: 5
+Error: No dataset loaded. Please load a dataset then try again.
+
+Main Menu
+---------
+1 - Process a new data file
+2 - Choose units
+3 - Edit room filter
+4 - Show summary statistics
+5 - Show temperature by date and time
+6 - Show histogram of temperatures
+7 - Quit
+the current temperature is None
+Enter [1-7] for the menu option you would like to select: 7
+Thank you for using the STEM Center Temperature Project
+
+Process finished with exit code 0
+---------------------------------------------------------------
