@@ -1,3 +1,6 @@
+HOW TO RUN:
+Navigate to DisplayTable.py, and RUN.
+
 Project folder:
 Haadik-cs3a-project11
 
